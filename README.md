@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-0D9488?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:kamalesh0910kk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D9488?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/kamalesh-a-p0910"><img src="https://img.shields.io/badge/LINKEDIN-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/apkamalesh"><img src="https://img.shields.io/badge/GITHUB-10B981?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
