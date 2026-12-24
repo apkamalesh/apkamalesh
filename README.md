@@ -165,7 +165,7 @@ Engineering practices I apply to every project:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=0B1F1A&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=D1FAE5&dates=D1FAE5" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=apkamalesh&hide_border=true&background=0B1F1A&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=D1FAE5&dates=D1FAE5" />
 </p>
 
 ---
