@@ -161,8 +161,8 @@ Engineering practices I apply to every project:
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&title_color=34D399&icon_color=10B981&text_color=D1FAE5&bg_color=0B1F1A" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&title_color=34D399&text_color=D1FAE5&bg_color=0B1F1A" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=https://github.com/apkamalesh&show_icons=true&hide_border=true&title_color=34D399&icon_color=10B981&text_color=D1FAE5&bg_color=0B1F1A" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/apkamalesh&layout=compact&hide_border=true&title_color=34D399&text_color=D1FAE5&bg_color=0B1F1A" />
 </p>
 
 <p align="center">
