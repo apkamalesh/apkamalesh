@@ -1,5 +1,5 @@
 <h1 align="center">KAMALESH A P</h1>
-<h3 align="center">Full Stack Developer · Building RAG & AI Document Systems</h3>
+<h3 align="center">Full Stack Developer · AI Engineer</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Tamil_Nadu,_India-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white" />
@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-0D9488?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GITHUB-10B981?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/kamalesh-a-p0910)"><img src="https://img.shields.io/badge/LINKEDIN-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/apkamalesh"><img src="https://img.shields.io/badge/GITHUB-10B981?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
@@ -22,7 +22,7 @@ My recent work focuses on **retrieval-augmented generation (RAG)**. My flagship 
 
 **Quick facts**
 - 🎓 B.E. Electronics and Communication Engineering, Bannari Amman Institute of Technology (2022–2026)
-- 📍 Tamil Nadu, India
+- 📍 Tiruppur,Tamil Nadu, India
 - 🧠 Focus: RAG pipelines, hybrid search, LLM guardrails, full-stack engineering
 - 🤝 Open to: Full-stack and backend roles, AI engineering roles
 
