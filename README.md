@@ -2,8 +2,8 @@
 <h3 align="center">Full Stack Developer · AI Engineer</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tamil_Nadu,_India-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/B.E._ECE-BIT_Erode_(2022--2026)-10B981?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="//img.shields.io/badge/Tamil_Nadu,_India-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="//img.shields.io/badge/B.E._ECE-BIT_Erode_(2022--2026)-10B981?style=for-the-badge&logo=academia&logoColor=white" />
 </p>
 
 <p align="center">
