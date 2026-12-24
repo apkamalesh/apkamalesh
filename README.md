@@ -18,7 +18,7 @@
 
 I'm an Electronics and Communication Engineering graduate who builds full-stack applications end to end, from database schema and REST APIs to the interface people actually use.
 
-My recent work focuses on **retrieval-augmented generation (RAG)**. My flagship project, **PolicyPilot**, answers employee policy questions from PDFs with citations to the exact page, and refuses questions the documents don't cover instead of guessing.
+My recent work focuses on **retrieval-augmented generation (RAG)**. My flagship project, **QuickCheck**, answers employee policy questions from PDFs with citations to the exact page, and refuses questions the documents don't cover instead of guessing.
 
 **Quick facts**
 - 🎓 B.E. Electronics and Communication Engineering, Bannari Amman Institute of Technology (2022–2026)
@@ -34,7 +34,7 @@ My recent work focuses on **retrieval-augmented generation (RAG)**. My flagship 
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 PolicyPilot: Company Policy Assistant
+### 🧭 PolicyPilot: Company QuickCheck
 A RAG system for HR policy questions, with page-level citations and confidence-based refusal.
 
 **Highlights**
@@ -46,7 +46,7 @@ A RAG system for HR policy questions, with page-level citations and confidence-b
 
 **Stack:** Python · FastAPI · React · Tailwind · ChromaDB · sentence-transformers · Gemini API
 
-[View repository](https://github.com/YOUR_USERNAME/policypilot)
+[View repository](https://github.com/apkamalesh/QuickCheck)
 
 </td>
 <td width="50%" valign="top">
@@ -60,6 +60,11 @@ A full-stack platform for tracking learning outcomes across three roles.
 - Learning-outcome analytics built on the stored data
 
 **Stack:** Java · Spring Boot · React.js · Spring Data JPA · MySQL
+
+[View repository](https://github.com/apkamalesh/loms-frontend)
+[View repository](https://github.com/apkamalesh/loms-backend)
+[View repository](https://github.com/apkamalesh/ai-farm-guide-frontend)
+[View repository](https://github.com/apkamalesh/ai-farm-guide-backend)
 
 </td>
 </tr>
