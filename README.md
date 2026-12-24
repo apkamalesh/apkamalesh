@@ -164,10 +164,6 @@ Engineering practices I apply to every project:
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apkamalesh&layout=compact&hide_border=true&title_color=34D399&text_color=D1FAE5&bg_color=0B1F1A" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=apkamalesh&hide_border=true&background=0B1F1A&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=D1FAE5&dates=D1FAE5" />
-</p>
-
 ---
 
 <p align="center"><i>"Good engineering is clear, tested, and honest about what it can and can't do."</i></p>
