@@ -63,8 +63,6 @@ A full-stack platform for tracking learning outcomes across three roles.
 
 [View repository](https://github.com/apkamalesh/loms-frontend)
 [View repository](https://github.com/apkamalesh/loms-backend)
-[View repository](https://github.com/apkamalesh/ai-farm-guide-frontend)
-[View repository](https://github.com/apkamalesh/ai-farm-guide-backend)
 
 </td>
 </tr>
@@ -79,6 +77,9 @@ A full-stack agricultural app that delivers crop insights and recommendations to
 - Multilingual support so crop information reaches farmers in their own language
 
 **Stack:** React.js · Spring Boot · REST APIs
+
+[View repository](https://github.com/apkamalesh/ai-farm-guide-frontend)
+[View repository](https://github.com/apkamalesh/ai-farm-guide-backend)
 
 </td>
 <td width="50%" valign="top">
