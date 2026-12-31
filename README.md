@@ -1,28 +1,169 @@
-<h1 align="center">Hi 👋, I'm KAMALESH A P</h1>
-<h3 align="center">Full Stack Developer | Java, Spring Boot, React | RAG & AI Document Assistants</h3>
+<h1 align="center">KAMALESH A P</h1>
+<h3 align="center">Full Stack Developer · AI Engineer</h3>
 
-- 🔭 I’m currently working on [QuickCheck](github.com/apkamalesh/QuickCheck)
-
-- 🌱 I’m currently learning **Advanced RAG evaluation and LLM agents**
-
-- 💬 Ask me about **RAG systems, FastAPI, React, Spring Boot**
-
-- 📫 How to reach me **kamalesh0910kk@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1ojM0gyV5zx09U_6lO-oCW-kgCDwiHdh5/view?usp=drivesdk](https://drive.google.com/file/d/1ojM0gyV5zx09U_6lO-oCW-kgCDwiHdh5/view?usp=drivesdk)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kamalesh-a-p0910/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kamalesh-a-p0910/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/kamalesh_a_p" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/kamalesh_a_p" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/apkamalesh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/apkamalesh/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Tamil_Nadu,_India-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/B.E._ECE-BIT_Erode_(2022--2026)-10B981?style=for-the-badge&logo=academia&logoColor=white" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="mailto:kamalesh0910kk@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D9488?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kamalesh-a-p0910"><img src="https://img.shields.io/badge/LINKEDIN-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/apkamalesh"><img src="https://img.shields.io/badge/GITHUB-10B981?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=apkamalesh&show_icons=true&locale=en&layout=compact" alt="apkamalesh" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=apkamalesh&show_icons=true&locale=en" alt="apkamalesh" /></p>
+## About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=apkamalesh&" alt="apkamalesh" /></p>
+I'm an Electronics and Communication Engineering graduate who builds full-stack applications end to end, from database schema and REST APIs to the interface people actually use.
+
+My recent work focuses on **retrieval-augmented generation (RAG)**. My flagship project, **QuickCheck**, answers employee policy questions from PDFs with citations to the exact page, and refuses questions the documents don't cover instead of guessing.
+
+**Quick facts**
+- 🎓 B.E. Electronics and Communication Engineering, Bannari Amman Institute of Technology (2022–2026)
+- 📍 Tiruppur,Tamil Nadu, India
+- 🧠 Focus: RAG pipelines, hybrid search, LLM guardrails, full-stack engineering
+- 🤝 Open to: Full-stack and backend roles, AI engineering roles
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 PolicyPilot: Company QuickCheck
+A RAG system for HR policy questions, with page-level citations and confidence-based refusal.
+
+**Highlights**
+- Hybrid retrieval: ChromaDB vector search + BM25 keyword search, merged with Reciprocal Rank Fusion
+- BGE cross-encoder reranker and a confidence threshold, so the LLM only answers when evidence is strong
+- Citation check that rejects answers citing pages that were never retrieved
+- Role-based access, scrypt password hashing, signed sessions, Google sign-in limited to HR-approved accounts
+- HR dashboard for unanswered questions, helpfulness votes, and policy review reminders
+
+**Stack:** Python · FastAPI · React · Tailwind · ChromaDB · sentence-transformers · Gemini API
+
+[View repository](https://github.com/apkamalesh/QuickCheck)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Learning Outcomes Monitoring Platform
+A full-stack platform for tracking learning outcomes across three roles.
+
+**Highlights**
+- Three role-based dashboards for admins, teachers and students
+- REST APIs with Spring Data JPA and MySQL for storing and retrieving student records
+- Learning-outcome analytics built on the stored data
+
+**Stack:** Java · Spring Boot · React.js · Spring Data JPA · MySQL
+
+[View repository](https://github.com/apkamalesh/loms-frontend)
+[View repository](https://github.com/apkamalesh/loms-backend)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 AI-Farming Guide
+A full-stack agricultural app that delivers crop insights and recommendations to farmers.
+
+**Highlights**
+- Five or more REST endpoints with Spring Boot and secure frontend–backend communication
+- Multilingual support so crop information reaches farmers in their own language
+
+**Stack:** React.js · Spring Boot · REST APIs
+
+[View repository](https://github.com/apkamalesh/ai-farm-guide-frontend)
+[View repository](https://github.com/apkamalesh/ai-farm-guide-backend)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Built for correctness
+Engineering practices I apply to every project:
+- Validate inputs at the API boundary
+- Enforce roles on the server, not just in the UI
+- Refuse or flag uncertain results rather than guessing
+- Log what matters, without storing personal details unnecessarily
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-0D9488?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-10B981?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-0F766E?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-0D9488?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-10B981?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-0F766E?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0D9488?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-10B981?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-0F766E?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-0D9488?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChromaDB-10B981?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Gemini-0F766E?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0D9488?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-10B981?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-0F766E?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-0D9488?style=for-the-badge&logo=apachemaven&logoColor=white" />
+</p>
+
+---
+
+## Core Expertise
+
+| Domain | Details |
+|---|---|
+| **Full Stack Development** | React frontends wired to REST APIs and relational databases |
+| **Backend & APIs** | FastAPI and Spring Boot services, Spring Data JPA, secure API communication |
+| **RAG & Applied AI** | Chunking, embeddings, hybrid search, reranking, cited answers with guardrails |
+| **Databases** | MySQL schema design, MongoDB, data modelling with Hibernate |
+| **Engineering practice** | Git, Postman-tested APIs, Maven builds, local-first development |
+
+---
+
+## Certifications
+
+- 🏅 **Agentic AI Foundations Associate**, Oracle
+- 🏅 **Full Stack Development**, Novitech R&D Pvt. Ltd.
+- 🏅 **SQL Certificate**, HackerRank
+
+---
+
+## Current Focus
+
+- **Learning:** Advanced RAG evaluation, agent design, and production-grade backend architecture
+- **Building:** AI-assisted tools that solve practical problems, with clean and testable architecture
+- **Open to:** Full-stack and AI engineering roles, and open-source collaboration
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apkamalesh&layout=compact&hide_border=true&title_color=34D399&text_color=D1FAE5&bg_color=0B1F1A" />
+</p>
+
+---
+
+<p align="center"><i>"Good engineering is clear, tested, and honest about what it can and can't do."</i></p>
